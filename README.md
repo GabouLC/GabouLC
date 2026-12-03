@@ -1,23 +1,29 @@
 # Gabriel León Cangalaya
 
-**Practicante de Data Engineering en Interseguro · Estudiante de 8.º ciclo de Ingeniería de Computación y Sistemas (USMP)**
+**Practicante de Data Engineering | Calidad y Gobierno de Datos · Ingeniería de Computación y Sistemas (USMP)**
 
-Construyo cargas de datos en la nube y reglas de calidad para que los datos se puedan usar con confianza. Me interesan la ingeniería y el gobierno de datos, y la IA aplicada a datos.
+Trabajo en confiabilidad, calidad e ingeniería de datos en la nube para que los datos sirvan para tomar decisiones reales. Me enfoco en flujos ETL/ELT gobernados, diagnóstico de causa raíz, linaje y automatización con IA aplicada bajo pruebas y criterio técnico.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gabriel_León-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-le%C3%B3n-c/)
-[![Email](https://img.shields.io/badge/Email-gabrielomchos88%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:gabrielomchos88@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gabriel_León-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriel-leon-cangalaya/)
+[![Email](https://img.shields.io/badge/Email-gabriel__leon3%40usmp.pe-1E293B?style=flat-square&logo=maildotru&logoColor=white)](mailto:gabriel_leon3@usmp.pe)
 
-### Con qué trabajo
+---
 
-| Área | Herramientas |
+### Enfoque y herramientas
+
+| Área | Stack y prácticas |
 | :--- | :--- |
-| Datos y nube | SQL · Python · BigQuery · Airflow · PostgreSQL · SQL Server |
-| Calidad y gobierno de datos | reglas de calidad · perfilamiento · linaje |
-| Desarrollo | FastAPI · Streamlit · Docker · Git · C# (.NET) |
-| BI | Tableau · Power BI |
-| IA aplicada | Claude Code · servidores MCP · agentes |
+| **Datos y nube** | SQL (`BigQuery`, `T-SQL`, `PostgreSQL`, `SQL Server`) · Python (`pandas`, `DuckDB`) · Apache Airflow · Dataplex · Firestore |
+| **Calidad y gobierno** | Análisis de causa raíz · Reglas de calidad · Perfilamiento · Modelado (`SCD2`) · Linaje (`OpenLineage`) · Protección `PII` |
+| **BI y analítica** | Power BI · Looker Studio · Tableau · Excel |
+| **Desarrollo y DevSecOps** | FastAPI · Streamlit · Vue 3 · TypeScript · C# (`.NET`) · Docker · GitHub Actions (`CI/CD`, `CodeQL`) · Playwright |
+| **IA aplicada** | Claude Code · Cursor · Servidores `MCP` · Langfuse (`LLMOps`) · Agentes y pipelines NLP |
 
-### Proyectos públicos
+---
 
-- **[dq-center](https://github.com/GabouLC/dq-center)**: portal de calidad de datos para una aseguradora ficticia, con datos sintéticos. Tiene un motor de reglas, una API en FastAPI y cortes diarios en BigQuery. Es el proyecto del curso Diseño e Implementación de Sistemas (USMP), donde fui Product Owner de un equipo de 5.
-- **[Distributed-Logistics-Platform](https://github.com/GabouLC/Distributed-Logistics-Platform)**: logística post-compra (inventario, pagos y envíos) con microservicios en .NET Aspire, RabbitMQ y Redis.
+### Proyectos destacados
+
+- **[Smart-DQ (`dq-center`)](https://github.com/GabouLC/dq-center)** — Portal de calidad y privacidad de datos sobre datos sintéticos con reglas de negocio, API en `FastAPI`, interfaz en `Vue 3/TypeScript`, cortes en `BigQuery/Firestore`, caché resiliente y pruebas E2E en `Playwright`. *(Data Enabler y Product Owner · USMP)*
+- **[AgroSmart Insights](https://github.com/equipo2-AgroSmart-Insights/Agrosmart-Insights)** — Plataforma colaborativa donde lideré el frente de `DevSecOps` y `LLMOps`: pipelines `CI/CD` en `GitHub Actions`, escaneo de secretos, análisis estático (`CodeQL`), pruebas E2E y de carga (`k6`), validación de flujos `n8n` y evaluación automatizada de IA con `Langfuse`. *(Líder DevSecOps / LLMOps · USMP)*
+- **[pii-detector-seguros](https://github.com/GabouLC/pii-detector-seguros)** — Pipeline híbrido en español sobre datos sintéticos para detectar datos personales sensibles (`PII`) en textos del sector asegurador combinando reglas determinísticas, `Microsoft Presidio/spaCy` y `GLiNER`.
+- **[Distributed-Logistics-Platform](https://github.com/GabouLC/Distributed-Logistics-Platform)** — Arquitectura de microservicios para logística post-compra (inventario, pagos y envíos) con `.NET Aspire`, `RabbitMQ` y `Redis`.
